@@ -8,8 +8,8 @@ void timMaxMin(int *a, int n) {
         if (*(a + i) < min)
             min = *(a + i);
     }
-    printf("So lon nhat: %d\n", max);
-    printf("So nho nhat: %d\n", min);
+    printf("So  lon  nhat: %d\n", max);
+    printf("So  nho  nhat: %d\n", min);
 }
 int main() {
     int a[100], n;
